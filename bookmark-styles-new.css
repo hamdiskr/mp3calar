@@ -1,0 +1,106 @@
+/* Temiz Bayrak Sistemi - Sıfırdan */
+
+/* Bayrak çizgileri */
+.waveform-bookmark {
+    position: absolute;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: #ff4757;
+    z-index: 5;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.waveform-bookmark:hover {
+    width: 4px;
+    background: #ff2e43;
+}
+
+/* Bayrak etiketleri - basit ve temiz */
+.waveform-bookmark-label {
+    position: absolute;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    border: 2px solid;
+}
+
+/* Seviye renkleri */
+.waveform-bookmark-label[data-level="0"] {
+    background: linear-gradient(135deg, #ffc107, #ff9800);
+    border-color: #ff8f00;
+}
+
+.waveform-bookmark-label[data-level="1"] {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    border-color: #1e7e34;
+}
+
+.waveform-bookmark-label[data-level="2"] {
+    background: linear-gradient(135deg, #007bff, #6610f2);
+    border-color: #0056b3;
+}
+
+/* Hover efekti */
+.waveform-bookmark-label:hover {
+    transform: scale(1.05) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Silme butonu */
+.bookmark-delete-btn {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #dc3545;
+    color: white;
+    border: none;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.bookmark-delete-btn:hover {
+    background: #c82333;
+    transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .waveform-bookmark-label {
+        font-size: 10px;
+        padding: 4px 8px;
+    }
+    
+    .bookmark-delete-btn {
+        width: 16px;
+        height: 16px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .waveform-bookmark-label {
+        font-size: 9px;
+        padding: 3px 6px;
+    }
+    
+    .bookmark-delete-btn {
+        width: 14px;
+        height: 14px;
+        font-size: 8px;
+    }
+}
